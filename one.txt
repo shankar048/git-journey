@@ -1,10 +1,6 @@
 one
 1
-<<<<<<< Updated upstream
+
 hello
 
-=======
-hii
-shankar
-kusuma
->>>>>>> Stashed changes
+
